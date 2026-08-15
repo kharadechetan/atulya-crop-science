@@ -41,7 +41,7 @@ export function Footer() {
             <ul className="space-y-3 text-sm text-primary-foreground/80">
               <li className="flex items-start space-x-3">
                 <MapPin className="h-5 w-5 shrink-0 mt-0.5" />
-                <span>Atulya Agro House, 1st Floor, Plot No. 8, Near Kisan Petrol Pump, Wijapur Road, Solapur - 413004 (Maharashtra)</span>
+                <span>Atulya Crop Science, Shri Ram Nagar, Mangrul, Taluka Junnar, District Pune, Maharashtra – 412411, India.</span>
               </li>
               <li className="flex items-center space-x-3">
                 <Phone className="h-5 w-5 shrink-0" />

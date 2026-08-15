@@ -1,0 +1,473 @@
+{
+  "brand": "Atulya Crop Science",
+  "brandTagline": "Ground to Sky",
+  "company": {
+    "email": "atulyacropscience2017@gmail.com",
+    "phonePrimary": "+91 9175961824",
+    "phoneSecondary": "+91 8600871980",
+    "address": "Atulya Agro House, 1st Floor, Plot No. 8, Near Kisan Petrol Pump, Wijapur Road, Solapur - 413004 (Maharashtra)"
+  },
+  "products": [
+    {
+      "slug": "amosil",
+      "name": "Amosil",
+      "nameLocal": "अ‍ॅमोसिल",
+      "category": "Plant Growth Promoter / Bio-Stimulant",
+      "form": "Powder",
+      "headline": "For strong and healthy growth of crops",
+      "headlineLocal": "पिकाच्या सशक्त व निरोगी वाढीसाठी",
+      "tagline": "A tonic to boost plant resistance/immunity",
+      "taglineLocal": "रोप प्रतिकारक वाढीसाठी संजीवनी",
+      "description": "A growth-promoting bio-stimulant powder that strengthens plant cell structure, boosts disease resistance, and supports healthy growth even under adverse weather.",
+      "keyBenefits": [
+        "Strengthens cell walls",
+        "Increases disease resistance",
+        "Protects the photosynthesis process",
+        "Increases chlorophyll content",
+        "Controls rate of transpiration",
+        "Strengthens leaves, branches and stem",
+        "Controls abiotic and biotic stress",
+        "Boosts growth even in adverse weather",
+        "Improves availability of nutrients"
+      ],
+      "dosage": "1 to 1.5 gram per litre of water (foliar spray)",
+      "applicationMethod": "Foliar spray",
+      "targetCrops": [
+        "Onion",
+        "All crops"
+      ],
+      "packSizes": [
+        "Not specified on available label — confirm before publishing"
+      ],
+      "images": [
+        "1000316007.jpg",
+        "1000321288.jpg"
+      ],
+      "verified": false,
+      "verificationNotes": "Pack sizes and full composition not visible on the available label photos — confirm with owner before publishing.",
+      "featured": true
+    },
+    {
+      "slug": "nutri-king-drip",
+      "name": "Nutri King Drip",
+      "nameLocal": "न्युट्रीकिंग ड्रिप",
+      "category": "Liquid Fertilizer / Drip Nutrition",
+      "form": "Liquid",
+      "headline": "For all-round growth of the crop",
+      "headlineLocal": "पिकाच्या सर्वांगीण वाढीसाठी..",
+      "tagline": "For better growth and higher yield",
+      "description": "A liquid fermented organic manure that rapidly builds organic carbon in the soil, balances soil biology, and supports root growth, pollination, and fruit-setting through drip application.",
+      "keyBenefits": [
+        "Rapidly increases organic carbon in soil",
+        "Maintains balance of soil's physical, chemical & biological properties",
+        "Helps root growth",
+        "Aids pollination and flower/fruit setting",
+        "Improves soil structure — aeration, water holding, root growth",
+        "Boosts beneficial soil microbes"
+      ],
+      "dosageSchedule": [
+        {
+          "stage": "2–3 days after planting",
+          "dose": "500 ml/acre"
+        },
+        {
+          "stage": "Flowering stage",
+          "dose": "1 litre/acre"
+        },
+        {
+          "stage": "Fruit-setting stage",
+          "dose": "2 litre/acre"
+        },
+        {
+          "stage": "With potash-rich fertilizer (for size & colour development)",
+          "dose": "2 litre/acre"
+        }
+      ],
+      "applicationMethod": "Drip irrigation",
+      "packSizes": [
+        "1 Ltr"
+      ],
+      "images": [
+        "1000316010.jpg",
+        "1000321273.jpg"
+      ],
+      "verified": false,
+      "verificationNotes": "Confirm official pack sizes beyond 1 Ltr, if any.",
+      "featured": true
+    },
+    {
+      "slug": "root-shine",
+      "name": "Root Shine",
+      "nameLocal": "रूटशाइन",
+      "category": "Soil Conditioner / Root Stimulant",
+      "form": "Powder",
+      "composition": "Potassium Humate 98% w/w",
+      "headline": "Increase soil fertility, improve crop health!",
+      "headlineLocal": "मातीची सुपीकता वाढवा, पिकांचे आरोग्य सुधारवा!",
+      "tagline": "Powerful organic nutrition — natural growth, bountiful yield",
+      "taglineLocal": "शक्तिशाली सेंद्रिय पोषण – नैसर्गिक वाढ, भरघोस उत्पादन",
+      "description": "A 98% potassium humate powder that strengthens root systems, boosts soil fertility and organic content, and improves nutrient and water uptake — helping crops withstand heat, drought, and salinity stress.",
+      "keyBenefits": [
+        "Strengthens root growth, widens root spread",
+        "Increases soil fertility by boosting organic content",
+        "Increases nutrient uptake",
+        "Increases water-holding capacity, helps in drought",
+        "Increases stress tolerance — heat, drought, salinity",
+        "Increases yield and production quality"
+      ],
+      "dosage": "1 to 2 kg per acre (dose may vary with crop stage)",
+      "applicationMethod": "Soil/root application via drip or drenching",
+      "packSizes": [
+        "Not specified on available label — confirm before publishing"
+      ],
+      "images": [
+        "1000316013.jpg",
+        "1000321304.jpg"
+      ],
+      "verified": false,
+      "verificationNotes": "Confirm pack sizes."
+    },
+    {
+      "slug": "sea-vita",
+      "name": "Sea Vita",
+      "category": "Organic Bio-Stimulant / Seaweed Extract",
+      "form": "Liquid",
+      "headline": "The power of nature, nectar-like for crops!",
+      "headlineLocal": "निसर्गाची शक्ती, पिकांसाठी अमृततुल्य!",
+      "tagline": "Organic extract made from seaweed",
+      "taglineLocal": "समुद्री शेवाळ पासून बनवलेला सेंद्रिय अर्क",
+      "description": "A 100% natural seaweed extract rich in sea minerals, amino acids, and micronutrients — strengthens roots, improves flowering and fruit-setting, and helps crops tolerate stress. Suitable for organic farming.",
+      "keyBenefits": [
+        "Strengthens root growth and root density",
+        "Improves plant growth — leaves, stem, branches",
+        "Increases flowering and fruit setting",
+        "Increases stress tolerance (drought, heat, salinity)",
+        "Improves yield and produce quality",
+        "Rich source of sea minerals, amino acids, micro-nutrients"
+      ],
+      "claims": "100% natural seaweed extract, suitable for organic farming",
+      "targetCrops": [
+        "Vegetables",
+        "Sugarcane",
+        "Cotton",
+        "Grapes",
+        "Beans/pulses"
+      ],
+      "packSizes": [
+        "Not specified on available label — confirm before publishing"
+      ],
+      "images": [
+        "1000316016.jpg",
+        "1000321263.jpg",
+        "1000321268.jpg"
+      ],
+      "verified": false,
+      "verificationNotes": "Confirm pack sizes and dosage.",
+      "featured": true
+    },
+    {
+      "slug": "golden-super-ultra",
+      "name": "Golden Super Ultra",
+      "category": "Root Growth / Crop Nutrition",
+      "form": "Powder (box packaging)",
+      "description": "Strengthens natural root growth, improves uptake of nutrients and water (including phosphorus and zinc), increases yield and stress tolerance, and supports long-term soil health.",
+      "keyBenefits": [
+        "Strengthens natural root growth and root strength",
+        "Improves uptake of nutrients & water (phosphorus, zinc, etc.)",
+        "Increases yield and stress tolerance",
+        "Improves soil health and biological activity, sustains long-term fertility"
+      ],
+      "packSizes": [
+        "500 GM"
+      ],
+      "images": [
+        "1000316019.jpg"
+      ],
+      "verified": false,
+      "verificationNotes": "Only shown as part of a combo poster with Nutri King Drip — dosage and composition not independently confirmed. A standalone packshot photo is recommended."
+    },
+    {
+      "slug": "golden-super-gel",
+      "name": "Golden Super Gel",
+      "category": "Humic/Fulvic Acid Soil & Root Conditioner",
+      "form": "Gel (jar)",
+      "composition": {
+        "humicAcid": "50% (best-effort read from label — confirm)",
+        "fulvicAcid": "10% (best-effort read — confirm)",
+        "seaweed": "10% (best-effort read — confirm)",
+        "aminoAcid": "10% (best-effort read — confirm)"
+      },
+      "description": "Extremely useful against soil-borne fungus in all crops and for the development of white/feeder roots.",
+      "descriptionLocal": "सर्व पिकांच्या जमिनीतील बुरशीवर तसेच पांढऱ्या मुळींसाठी अत्यंत उपयुक्त...!",
+      "regulatoryNote": "Label references a Central Govt. Approved Agri Clinic & Agri Business Scheme ID (partially legible as 'MS13BK') — confirm exact registration number before publishing.",
+      "packSizes": [
+        "Not specified — confirm before publishing"
+      ],
+      "images": [
+        "1000321258.jpg"
+      ],
+      "verified": false,
+      "verificationNotes": "Composition percentages and registration ID were only partially legible on the jar photo — must be confirmed against the physical label before publishing, since these are regulatory claims."
+    },
+    {
+      "slug": "bouncer",
+      "name": "Bouncer",
+      "nameLocal": "बाऊन्सर",
+      "category": "Herbicide Effect Booster / Adjuvant",
+      "form": "Liquid",
+      "headline": "A booster that increases herbicide effect!",
+      "headlineLocal": "तणनाशकाचा परिणाम वाढविणारे बूस्टर!",
+      "positioning": "Clean crop • Higher yield • Sustainable farming",
+      "positioningLocal": "स्वच्छ पीक • उच्च उत्पादन • शाश्वत शेती",
+      "description": "A booster that speeds up herbicide action and works as a carrier so the herbicide reaches weed roots faster — effective even in rainy conditions, for fast, complete weed control and crop protection.",
+      "keyBenefits": [
+        "Booster that increases herbicide effectiveness",
+        "Fast and effective control over weeds",
+        "Effective even in rainy/wet conditions",
+        "Crop protection and increased yield"
+      ],
+      "targetCrops": [
+        "Sugarcane",
+        "Soybean",
+        "Cotton",
+        "Onion",
+        "Maize",
+        "All other crops"
+      ],
+      "dosage": "1.5 ml per litre of water",
+      "packSizes": [
+        "100 ml",
+        "250 ml",
+        "500 ml",
+        "1 Ltr"
+      ],
+      "images": [
+        "1000321266.jpg",
+        "1000321299.jpg",
+        "1000321302.jpg"
+      ],
+      "verified": false,
+      "verificationNotes": "Confirm which herbicides Bouncer is approved/recommended to be used alongside, and confirm full composition.",
+      "featured": true
+    },
+    {
+      "slug": "combi-drip-special",
+      "name": "Combi Drip Special",
+      "category": "Multi-Nutrient (NPK + Micronutrient) Liquid Fertilizer",
+      "form": "Liquid",
+      "tagline": "For better growth & higher yield",
+      "description": "A multi-nutrient liquid fertilizer supplying nitrogen, phosphorus, zinc, and potassium via drip irrigation for balanced crop nutrition.",
+      "applicationMethod": "Drip irrigation. Shake well before use.",
+      "packSizes": [
+        "5 Ltr (approximate — confirm)"
+      ],
+      "images": [
+        "1000321267.jpg"
+      ],
+      "verified": false,
+      "verificationNotes": "Batch no., mfg. date, licence no., MRP, and exact composition were not clearly legible on the jerry can photo — must be confirmed from the physical label before publishing."
+    },
+    {
+      "slug": "3-in-1",
+      "name": "3 in 1",
+      "category": "Multi-Purpose Crop Input",
+      "form": "Liquid",
+      "tagline": "For All Crops",
+      "description": "A multi-purpose crop input from Atulya Crop Science suitable for all crops.",
+      "packSizes": [
+        "Not specified — confirm before publishing"
+      ],
+      "images": [
+        "1000321274.jpg"
+      ],
+      "verified": false,
+      "verificationNotes": "Exact composition, use-case, and dosage were not visible in the available photo — needs full details from the owner before this product page is published."
+    },
+    {
+      "slug": "nutri-king-plus",
+      "name": "Nutri King+",
+      "nameLocal": "न्युट्रीकिंग +",
+      "category": "Humic/Fulvic Acid Plant Growth Promoter",
+      "form": "Liquid (box packaging)",
+      "tagline": "For Better Growth and Higher Yield",
+      "description": "A double-fermented plant extract formula supplying bio-available nutrients, enzymes, and cytokinins — boosts vegetative growth and photosynthesis, greens up foliage, improves flowering and fruit-setting, and reduces flower drop.",
+      "composition": {
+        "humicAcid": "Not clearly legible on box — confirm",
+        "fulvicAcid": "10%",
+        "preservative": "5%",
+        "stabilizer": "Q.S.",
+        "fillerMaterial": "0.1% (an additional unlabelled figure of 85.9% also appears on the box; its exact row placement is unclear — confirm with owner)"
+      },
+      "keyBenefits": [
+        "Modern formula of double fermented plant extract",
+        "Nutrients available in bio-available form",
+        "Supplies enzymes and cytokinins",
+        "Helps maintain required C:N ratio",
+        "Boosts vegetative growth",
+        "Boosts photosynthesis",
+        "Leaves become greener, denser, healthier",
+        "Increases leaves, branches, flowers",
+        "Beneficial for flowering & fruit setting",
+        "Reduces flower drop",
+        "Improves fertilizer efficiency",
+        "Substantial increase in yield & quality"
+      ],
+      "targetCrops": [
+        "Tomato",
+        "Chilli",
+        "Onion",
+        "Rose",
+        "Pomegranate",
+        "Grapes"
+      ],
+      "packSizes": [
+        "500 ml"
+      ],
+      "productDetails": {
+        "batchNo": "ATUNKC+ (example — confirm actual batch numbering policy)",
+        "expiry": "3 years from date of manufacture",
+        "uspPerMl": "Rs. 2.80 per ml — confirm this is current before publishing any pricing reference"
+      },
+      "manufacturedMarketedBy": "Atulya Crop Science, Atulya Agro House, 1st Floor, Plot No. 8, Near Kisan Petrol Pump, Wijapur Road, Solapur - 413004 (Maharashtra)",
+      "images": [
+        "1000321277.jpg",
+        "IMG-20260812-WA0028.jpg"
+      ],
+      "verified": false,
+      "verificationNotes": "Humic acid percentage not legible; do not publish USP/price-per-ml figure on a non-ecommerce site without confirming it's appropriate to show."
+    },
+    {
+      "slug": "set-wet",
+      "name": "Set Wet",
+      "category": "Silicone-Based Spray Adjuvant",
+      "form": "Liquid",
+      "headline": "Give your spray complete support",
+      "headlineLocal": "आपल्या फवारणीला द्या परिपूर्ण साथ",
+      "tagline": "Spray effectively, harvest abundantly",
+      "taglineLocal": "फवारणी करा परिणामकारक, पीक घ्या भरघोस",
+      "description": "A silicone-based spray adjuvant that acts as a super spreader, sticker, and penetrant — ensures even coverage, better rain-fastness, and deeper leaf absorption for more effective spraying.",
+      "keyBenefits": [
+        "Super Spreader — ensures even spread across the entire leaf surface",
+        "Strong Sticker — increases adhesion, reduces wash-off by rain",
+        "Effective Penetrant — helps deeper absorption into the leaf",
+        "Increases spray efficiency and aids crop protection"
+      ],
+      "targetCrops": [
+        "Grain crops",
+        "Pulses",
+        "Fruit crops",
+        "Vegetables",
+        "Cotton",
+        "Sugarcane"
+      ],
+      "slogan": "Small drop, big result!",
+      "sloganLocal": "लहान थेंब, मोठा परिणाम!",
+      "packSizes": [
+        "Not specified — confirm before publishing"
+      ],
+      "images": [
+        "1000321283.jpg"
+      ],
+      "verified": false,
+      "verificationNotes": "Confirm dosage and pack sizes."
+    },
+    {
+      "slug": "atulya-stick",
+      "name": "Atulya Stick",
+      "category": "Wetting & Spreading Agent",
+      "form": "Liquid",
+      "tagline": "Powerful Wetting & Spreading Agent",
+      "description": "A wetting and spreading agent designed to improve spray coverage and effectiveness.",
+      "regulatoryNote": "Label references a Central Govt. Approved Agri Clinic & Agri Business Scheme ID (partially legible as 'MS13BK') — confirm exact registration number before publishing.",
+      "packSizes": [
+        "Not specified — confirm before publishing"
+      ],
+      "images": [
+        "1000321285.jpg"
+      ],
+      "verified": false,
+      "verificationNotes": "Composition, dosage, and full regulatory ID not legible in the available photo."
+    },
+    {
+      "slug": "nimaashtra",
+      "name": "Nimaashtra",
+      "category": "Botanical Pest Control (likely neem-based)",
+      "form": "Liquid",
+      "description": "A likely neem-based botanical pest-control product (name combines 'Neem' and 'Astra'/weapon). Label imagery shows a warrior figure with pest icons and pest-affected pods/flowers.",
+      "packSizes": [
+        "Not specified — confirm before publishing"
+      ],
+      "images": [
+        "1000321287.jpg"
+      ],
+      "verified": false,
+      "verificationNotes": "Composition, target pests, dosage, and application method were not legible in the available photo — this product should not go live until the owner confirms full details, since pest-control claims are regulated."
+    },
+    {
+      "slug": "atulya-crop-k",
+      "name": "Atulya Crop K",
+      "category": "Potassium-Based Nutrient Uptake Enhancer",
+      "form": "Liquid",
+      "tagline": "For Nutrient Uptake",
+      "description": "A potassium-based liquid formulated to enhance nutrient uptake across a wide range of crops.",
+      "targetCrops": [
+        "Onion",
+        "Sugarcane",
+        "Watermelon",
+        "Apple/Pomegranate",
+        "Potato",
+        "Berries"
+      ],
+      "packSizes": [
+        "Not specified — confirm before publishing"
+      ],
+      "images": [
+        "1000321298.jpg"
+      ],
+      "verified": false,
+      "verificationNotes": "Composition and dosage not visible on the available label photo."
+    },
+    {
+      "slug": "eco-zyme",
+      "name": "Eco Zyme",
+      "category": "Liquid Bio-Organic Herbal Extract",
+      "form": "Liquid",
+      "tagline": "Liquid Bio-Organic Herbal Extract",
+      "description": "A liquid bio-organic herbal extract formulated from a mix of vegetables and herbs for crop nutrition.",
+      "packSizes": [
+        "Not specified — confirm before publishing"
+      ],
+      "images": [
+        "1000321305.jpg"
+      ],
+      "verified": false,
+      "verificationNotes": "Composition, dosage, and target crops not visible on the available label photo."
+    },
+    {
+      "slug": "raiees",
+      "name": "Raiees",
+      "nameLocal": "राईस",
+      "category": "Crop Nutrition / Crop Care Liquid",
+      "form": "Liquid",
+      "description": "A crop nutrition liquid formulated for a wide range of vegetable and grain crops.",
+      "packSizes": [
+        "Not specified — confirm before publishing"
+      ],
+      "images": [
+        "IMG-20260812-WA0027.jpg"
+      ],
+      "verified": false,
+      "verificationNotes": "No ingredient panel was visible in the available photo — full composition, dosage, and category confirmation needed from the owner."
+    }
+  ],
+  "marketingLineupPosters": [
+    {
+      "note": "Full product-line poster (Marathi) — good source image for a Home/About 'our product range' banner, not a per-product image.",
+      "image": "1000321281.jpg"
+    },
+    {
+      "note": "Full product-line poster (English) — same as above.",
+      "image": "1000321286.jpg"
+    }
+  ]
+}
